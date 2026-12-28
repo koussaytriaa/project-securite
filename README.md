@@ -139,8 +139,3 @@ Limites restantes :
 - **Fichiers modifiables.** Une personne qui modifie de façon cohérente le journal et l'historique n'est pas détectée.
 - **Saturation.** Un programme local qui ouvre sans cesse des connexions peut encore ralentir le service.
 - **Coupure de courant.** L'écriture est forcée avec `sync()`, mais seul l'arrêt brutal du processus a été testé.
-
-## Aide extérieure
-
-Une IA, Claude Code (Anthropic), a été utilisée pour préparer l'environnement, écrire le code, les tests
-et la documentation, et expliquer le fonctionnement.
